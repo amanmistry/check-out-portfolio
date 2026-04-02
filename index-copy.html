@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Mistry | Web and UI/UX Designer</title>
+    <meta name="description" content="Portfolio of Aman Mistry, Web and UI/UX Designer creating responsive, SEO-friendly, and user-centric websites.">
+    
+    <!-- Tailwind CSS (via CDN for zero-configuration deployment readiness) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        black: '#0a0a0a',
+                        white: '#ffffff',
+                        gray: {
+                            50: '#f9f9f9',
+                            100: '#f2f2f2',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS (minimal, only for JS transition handling) -->
+    <style>
+        .project-card {
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+        .hide-card {
+            opacity: 0;
+            transform: scale(0.95);
+            pointer-events: none;
+            position: absolute;
+            visibility: hidden;
+        }
+    </style>
+</head>
+<body class="bg-white text-black font-sans antialiased leading-relaxed selection:bg-black selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-tighter uppercase">AM.</a>
+            <ul class="hidden md:flex space-x-10 text-xs font-bold tracking-widest uppercase text-gray-500">
+                <li><a href="#about" class="hover:text-black hover:underline underline-offset-4 transition-all">About</a></li>
+                <li><a href="#skills" class="hover:text-black hover:underline underline-offset-4 transition-all">Skills</a></li>
+                <li><a href="#projects" class="hover:text-black hover:underline underline-offset-4 transition-all">Projects</a></li>
+                <li><a href="#contact" class="hover:text-black hover:underline underline-offset-4 transition-all">Contact</a></li>
+            </ul>
+            <!-- Mobile Menu Button (Optional representation) -->
+            <button class="md:hidden text-black font-bold uppercase text-xs tracking-widest">Menu</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="max-w-6xl mx-auto w-full text-center md:text-left">
+            <h1 class="text-7xl md:text-9xl lg:text-[10rem] font-black tracking-tighter uppercase leading-none mb-8">
+                Aman<br/>Mistry<span class="text-gray-400">.</span>
+            </h1>
+            <p class="text-lg md:text-3xl text-gray-600 max-w-4xl font-light mb-12 leading-snug md:leading-normal">
+                Web and UI/UX Designer creating responsive, SEO-friendly, and user-centric websites.
+            </p>
+            <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                <span class="px-5 py-3 text-xs md:text-sm font-bold uppercase tracking-widest border-2 border-black text-black">Mobile-First</span>
+                <span class="px-5 py-3 text-xs md:text-sm font-bold uppercase tracking-widest bg-black text-white">Performance Optimized</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 md:py-32 px-6 border-t border-gray-200 bg-gray-50">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-12 lg:gap-24 items-start">
+            <div class="md:col-span-5 relative">
+                <h2 class="text-5xl md:text-6xl font-black tracking-tighter uppercase mb-6 sticky top-32 text-black">
+                    About<br/>Me.
+                </h2>
+            </div>
+            <div class="md:col-span-7 prose prose-lg prose-p:text-gray-600 prose-strong:text-black">
+                <p class="text-xl md:text-2xl leading-relaxed font-light mb-8">
+                    With over <strong>4+ years of experience</strong>, my professional journey began in traditional IT 
+                    (B.E. and Diploma in I.T.) before pivoting entirely into my passion: UI/UX and web design.
+                </p>
+                <p class="text-lg mb-8">
+                    Having an engineering foundation allows me to design with logic and systems in mind. 
+                    I bridge the gap between rigorous technical constraints and beautiful, intuitive aesthetics.
+                </p>
+                <div class="p-8 border border-gray-200 bg-white mt-8">
+                    <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-2">Current Role</p>
+                    <p class="text-xl font-medium mb-4">Lead Frontend & UI/UX Designer at Alite Project</p>
+                    <p class="text-sm font-bold uppercase tracking-widest bg-black text-white inline-block px-3 py-1 mb-4">Feb 2022 - Present</p>
+                    <p class="text-gray-600">
+                        Focusing heavily on usability and accessibility standards while leading frontend teams to deliver scalable, pixel-perfect digital experiences.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section id="skills" class="py-24 md:py-32 px-6 border-t border-gray-200">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-20">
+                <h2 class="text-5xl md:text-6xl font-black tracking-tighter uppercase mb-2 text-black">Tech Stack.</h2>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+                <!-- Design -->
+                <div>
+                    <h3 class="text-xl font-bold border-b-2 border-black pb-4 mb-6 uppercase tracking-widest">Design</h3>
+                    <ul class="space-y-4 text-lg text-gray-500 font-medium">
+                        <li class="hover:text-black transition-colors">Figma</li>
+                        <li class="hover:text-black transition-colors">Canva</li>
+                    </ul>
+                </div>
+                <!-- Frontend -->
+                <div>
+                    <h3 class="text-xl font-bold border-b-2 border-black pb-4 mb-6 uppercase tracking-widest">Frontend</h3>
+                    <ul class="space-y-4 text-lg text-gray-500 font-medium">
+                        <li class="hover:text-black transition-colors">HTML5 & CSS3</li>
+                        <li class="hover:text-black transition-colors">JavaScript & jQuery</li>
+                        <li class="hover:text-black transition-colors">Bootstrap</li>
+                        <li class="hover:text-black transition-colors">Tailwind CSS</li>
+                    </ul>
+                </div>
+                <!-- CMS/Tools -->
+                <div>
+                    <h3 class="text-xl font-bold border-b-2 border-black pb-4 mb-6 uppercase tracking-widest">CMS / Tools</h3>
+                    <ul class="space-y-4 text-lg text-gray-500 font-medium">
+                        <li class="hover:text-black transition-colors">Webflow</li>
+                        <li class="hover:text-black transition-colors">WordPress (Elementor)</li>
+                        <li class="hover:text-black transition-colors">Squarespace</li>
+                        <li class="hover:text-black transition-colors">Git</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Portfolio Section -->
+    <section id="projects" class="py-24 md:py-32 px-6 border-t border-gray-200 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+                <div>
+                    <h2 class="text-5xl md:text-6xl font-black tracking-tighter uppercase text-black">Works.</h2>
+                </div>
+                
+                <!-- Filters -->
+                <div id="filters" class="flex flex-wrap gap-3">
+                    <button class="filter-btn active px-5 py-2 text-xs font-bold uppercase tracking-widest border border-black bg-black text-white hover:bg-gray-900 transition-colors" data-filter="all">All</button>
+                    <button class="filter-btn px-5 py-2 text-xs font-bold uppercase tracking-widest border border-gray-300 text-gray-600 hover:border-black hover:text-black transition-colors" data-filter="webflow">Webflow</button>
+                    <button class="filter-btn px-5 py-2 text-xs font-bold uppercase tracking-widest border border-gray-300 text-gray-600 hover:border-black hover:text-black transition-colors" data-filter="wordpress">WordPress</button>
+                    <button class="filter-btn px-5 py-2 text-xs font-bold uppercase tracking-widest border border-gray-300 text-gray-600 hover:border-black hover:text-black transition-colors" data-filter="uiux">UI/UX</button>
+                </div>
+            </div>
+
+            <!-- Project Grid -->
+            <!-- We use flex wrap or grid; absolute positioning on hidden elements prevents grid blowout -->
+            <div id="project-grid" class="flex flex-wrap -mx-4 h-auto relative">
+                
+                <!-- Project 1 -->
+                <div class="project-card w-full sm:w-1/2 lg:w-1/3 px-4 mb-12" data-category="webflow">
+                    <div class="group block cursor-pointer">
+                        <div class="bg-gray-200 aspect-video lg:aspect-[4/5] mb-6 overflow-hidden relative">
+                            <div class="absolute inset-0 bg-gray-300 group-hover:scale-105 transition-transform duration-700 ease-in-out flex items-center justify-center text-gray-500 font-bold uppercase tracking-widest text-sm">Image Placeholder</div>
+                        </div>
+                        <h3 class="text-2xl font-black uppercase tracking-tighter mb-3 group-hover:text-gray-500 transition-colors">TechCorp Site</h3>
+                        <p class="text-sm text-gray-600 mb-5 leading-relaxed">A robust showcase of cross-browser compatibility and meticulous page speed optimization.</p>
+                        <div class="flex gap-2">
+                            <span class="text-[10px] uppercase tracking-widest font-bold border border-gray-300 px-2 py-1 text-gray-500">Webflow</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold border border-gray-300 px-2 py-1 text-gray-500">JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card w-full sm:w-1/2 lg:w-1/3 px-4 mb-12" data-category="wordpress">
+                    <div class="group block cursor-pointer">
+                        <div class="bg-gray-200 aspect-video lg:aspect-[4/5] mb-6 overflow-hidden relative">
+                            <div class="absolute inset-0 bg-gray-800 text-white group-hover:scale-105 transition-transform duration-700 ease-in-out flex items-center justify-center font-bold uppercase tracking-widest text-sm">Image Placeholder</div>
+                        </div>
+                        <h3 class="text-2xl font-black uppercase tracking-tighter mb-3 group-hover:text-gray-500 transition-colors">StyleStore E-Com</h3>
+                        <p class="text-sm text-gray-600 mb-5 leading-relaxed">Driving conversions through rigorous cross-browser compatibility and page speed optimization.</p>
+                        <div class="flex gap-2">
+                            <span class="text-[10px] uppercase tracking-widest font-bold border border-gray-300 px-2 py-1 text-gray-500">WordPress</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold border border-gray-300 px-2 py-1 text-gray-500">Elementor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card w-full sm:w-1/2 lg:w-1/3 px-4 mb-12" data-category="uiux">
+                    <div class="group block cursor-pointer">
+                        <div class="bg-gray-200 aspect-video lg:aspect-[4/5] mb-6 overflow-hidden relative">
+                            <div class="absolute inset-0 bg-gray-400 text-black group-hover:scale-105 transition-transform duration-700 ease-in-out flex items-center justify-center font-bold uppercase tracking-widest text-sm">Image Placeholder</div>
+                        </div>
+                        <h3 class="text-2xl font-black uppercase tracking-tighter mb-3 group-hover:text-gray-500 transition-colors">FinDash App</h3>
+                        <p class="text-sm text-gray-600 mb-5 leading-relaxed">High-fidelity UI/UX highlighting intuitive flows, cross-browser compatibility and perceived page speed.</p>
+                        <div class="flex gap-2">
+                            <span class="text-[10px] uppercase tracking-widest font-bold border border-gray-300 px-2 py-1 text-gray-500">Figma</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold border border-gray-300 px-2 py-1 text-gray-500">UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card w-full sm:w-1/2 lg:w-1/3 px-4 mb-12" data-category="webflow">
+                    <div class="group block cursor-pointer">
+                        <div class="bg-gray-200 aspect-video lg:aspect-[4/5] mb-6 overflow-hidden relative">
+                            <div class="absolute inset-0 bg-gray-600 text-white group-hover:scale-105 transition-transform duration-700 ease-in-out flex items-center justify-center font-bold uppercase tracking-widest text-sm">Image Placeholder</div>
+                        </div>
+                        <h3 class="text-2xl font-black uppercase tracking-tighter mb-3 group-hover:text-gray-500 transition-colors">SaaS Landing</h3>
+                        <p class="text-sm text-gray-600 mb-5 leading-relaxed">Engineered for maximal engagement, perfect cross-browser compatibility, and page speed optimization.</p>
+                        <div class="flex gap-2">
+                            <span class="text-[10px] uppercase tracking-widest font-bold border border-gray-300 px-2 py-1 text-gray-500">Webflow</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold border border-gray-300 px-2 py-1 text-gray-500">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="bg-black text-white pt-24 pb-12 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start gap-16 mb-16">
+            <div class="md:w-1/2">
+                <h2 class="text-5xl md:text-7xl font-black tracking-tighter uppercase mb-8 text-white">Let's<br/>Talk.</h2>
+                <div class="space-y-4">
+                    <p class="text-lg text-gray-400 font-medium">E. <a href="mailto:amanmistry18@gmail.com" class="text-white hover:text-gray-400 transition-colors">amanmistry18@gmail.com</a></p>
+                    <p class="text-lg text-gray-400 font-medium">P. <a href="tel:+919714336112" class="text-white hover:text-gray-400 transition-colors">9714336112</a></p>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 md:text-right flex flex-col md:items-end justify-between h-full space-y-12">
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="inline-block text-2xl md:text-4xl font-bold uppercase tracking-tighter border-b-4 border-white hover:text-gray-400 hover:border-gray-400 pb-2 transition-colors">
+                    LinkedIn Profile
+                </a>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold uppercase tracking-widest text-gray-600">
+            <p>&copy; <span id="year"></span> Aman Mistry.</p>
+            <p>Designed to be Minimal.</p>
+        </div>
+    </footer>
+
+    <!-- Vanilla Javascript Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set dynamic year
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // Project filtering logic
+            const filterContainer = document.getElementById('filters');
+            const btns = filterContainer.querySelectorAll('.filter-btn');
+            const cards = document.querySelectorAll('.project-card');
+
+            filterContainer.addEventListener('click', (e) => {
+                if (e.target.classList.contains('filter-btn')) {
+                    const btn = e.target;
+                    const filter = btn.getAttribute('data-filter');
+
+                    // Active state styling update for buttons
+                    btns.forEach(b => {
+                        b.classList.remove('bg-black', 'text-white');
+                        b.classList.add('border-gray-300', 'text-gray-600');
+                    });
+                    btn.classList.remove('border-gray-300', 'text-gray-600');
+                    btn.classList.add('bg-black', 'text-white', 'border-black');
+
+                    // Filter cards
+                    cards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        
+                        // To allow flexbox to animate/pack nicely, we drop 'absolute/hidden' toggles
+                        // Note: A smooth position-relayout usually requires a library like Isotope.
+                        // Here we do a CSS-based scaling hide with absolute positioning context toggling via class 'hide-card'
+                        if (filter === 'all' || filter === category) {
+                            card.classList.remove('hide-card');
+                        } else {
+                            card.classList.add('hide-card');
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
